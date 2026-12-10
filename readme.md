@@ -45,5 +45,5 @@ Illusion Blast -リファイン-のダウンロードありがとうございま
 
 2002年公開のIllusion Blastの完全リファインです。
 
-https://ppp.oohara.jp/download/ibr.zip
+https://ppp.oohara.jp/sp
 からどうぞ。
